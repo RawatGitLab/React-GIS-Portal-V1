@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 40% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 8%;
+
+    --primary: 200 95% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 210 40% 8%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 200 95% 92%;
+    --accent-foreground: 200 95% 40%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 200 95% 40%;
+
+    --radius: 0.75rem;
+
+    /* Custom GIS theme tokens */
+    --gis-blue: 200 95% 40%;
+    --gis-blue-dark: 200 95% 30%;
+    --gis-blue-light: 200 95% 95%;
+    --gis-teal: 180 85% 45%;
+    --gis-green: 150 85% 45%;
+    --gis-orange: 25 95% 55%;
+    --gis-purple: 270 85% 55%;
+    
+    /* Map specific tokens */
+    --map-background: 210 20% 95%;
+    --toolbar-background: 0 0% 100%;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    
+    /* Glass effect */
+    --glass-background: 0 0% 100% / 0.8;
+    --glass-border: 0 0% 100% / 0.2;
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-glow: 0 0 20px rgb(49 196 242 / 0.15);
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 200 95% 60%;
+    --primary-foreground: 222.2 84% 4.9%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 200 95% 60%;
+
+    /* Dark theme GIS tokens */
+    --gis-blue: 200 95% 60%;
+    --gis-blue-dark: 200 95% 50%;
+    --gis-blue-light: 200 95% 15%;
+    --gis-teal: 180 85% 55%;
+    --gis-green: 150 85% 55%;
+    --gis-orange: 25 95% 65%;
+    --gis-purple: 270 85% 65%;
+    
+    --map-background: 222.2 84% 4.9%;
+    --toolbar-background: 217.2 32.6% 17.5%;
+    --sidebar-background: 217.2 32.6% 17.5%;
+    --sidebar-border: 217.2 32.6% 25%;
+    
+    --glass-background: 222.2 84% 4.9% / 0.8;
+    --glass-border: 210 40% 98% / 0.1;
+    
+    --shadow-glow: 0 0 20px rgb(49 196 242 / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
